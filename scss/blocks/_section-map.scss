@@ -1,0 +1,32 @@
+.section-map {
+  position: relative;
+  padding: 180px 0;
+
+  &::before {
+    content: "V";
+    z-index: -1;
+    right: calc(50% + 555px);
+    transform: translate(50%, 0%);
+    line-height: 1;
+    @include decorNumber;
+    top: 180px;
+  }
+
+  @include mediaTablet {
+    padding: 90px 0;
+  }
+}
+
+.section-map__title {
+  margin-bottom: 88px;
+
+  @include mediaTablet {
+    padding: 44px;
+    margin-bottom: 0;
+  }
+}
+
+.map {
+  height: 358px;
+  background: #626262;
+}

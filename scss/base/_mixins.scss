@@ -1,0 +1,14 @@
+@mixin decorNumber {
+  position: absolute;
+  top: 0;
+  font-family: $font-accent;
+  font-weight: 700;
+  font-size: 400px;
+  opacity: 0.02;
+}
+
+@mixin mediaTablet {
+  @media screen and (max-width: $tablet) {
+    @content;
+  }
+}
